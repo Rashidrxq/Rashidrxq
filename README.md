@@ -2,7 +2,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/header.svg"/><img src="assets/header.svg" alt="Muhammed Rashid P P — Software Engineer"/></picture>
 
-<a href="https://gate2027-azure.vercel.app/">PORTFOLIO</a>
+<a href="[https://gate2027-azure.vercel.app/](https://rashidxxmhd.vercel.app/)">PORTFOLIO</a>
 &nbsp; · &nbsp;
 <a href="https://github.com/Rashidrxq">GITHUB</a>
 &nbsp; · &nbsp;
